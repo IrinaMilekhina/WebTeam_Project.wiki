@@ -6,8 +6,6 @@
 
 [Состав команды](https://docs.google.com/spreadsheets/d/1XwNE2fenvgPCKzrV3BntA4njRCvJ7LJqWU2Wnaf18UQ/edit)
 
-[GIT репозиторий](https://github.com/EuGeN-PYTHON/WebTeam_Project)
-
 [История разработки проекта](https://trello.com/b/Bec2GwfR/webteam-history)
 
 [Текущий спринт](https://trello.com/b/gVHnVW5L/sprint1)
